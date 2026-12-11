@@ -1,0 +1,17 @@
+tech,scheme,threads,time_geo,rss_mb
+OpenMP,row-bands,1,55.349320,126.394531
+OpenMP,blocks,1,4.005244,126.394531
+OpenMP,cache-blocks,1,4.230545,126.394531
+OpenMP,cache-blocks-row,1,4.253646,126.394531
+OpenMP,row-bands,2,33.521898,126.394531
+OpenMP,blocks,2,2.340344,126.394531
+OpenMP,cache-blocks,2,2.408180,126.394531
+OpenMP,cache-blocks-row,2,2.542558,126.394531
+OpenMP,row-bands,4,20.804787,126.394531
+OpenMP,blocks,4,1.644612,126.394531
+OpenMP,cache-blocks,4,1.713018,126.394531
+OpenMP,cache-blocks-row,4,1.632240,126.394531
+OpenMP,row-bands,8,18.108135,126.394531
+OpenMP,blocks,8,1.277045,126.394531
+OpenMP,cache-blocks,8,1.314791,126.394531
+OpenMP,cache-blocks-row,8,1.319525,126.394531
